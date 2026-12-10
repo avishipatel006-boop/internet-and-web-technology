@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA Clothing Store</title>
+
+    
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #F7F4F0;
+        color: #292B32;
+    }
+
+    /* HEADER */
+    .header {
+        background-color: #292B32;
+        color: white;
+        padding: 25px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 28px;
+        font-weight: bold;
+        letter-spacing: 4px;
+    }
+
+    .header-text {
+        font-size: 13px;
+        color: #F7F4F0;
+    }
+
+    /* NAVIGATION */
+    .navbar {
+        background-color: #793E49;
+        padding: 16px;
+        text-align: center;
+    }
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        margin: 0 25px;
+        font-size: 14px;
+    }
+
+    .navbar a:hover {
+        color: #D6DDE2;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        background-color: #D6DDE2;
+        min-height: 430px;
+        padding: 90px 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 700px;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+        color: #292B32;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+        line-height: 1.8;
+        color: #4F5863;
+        margin-bottom: 30px;
+    }
+
+    .hero-content button {
+        background-color: #793E49;
+        color: white;
+        border: none;
+        padding: 14px 30px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    .hero-content button:hover {
+        background-color: #5D3039;
+    }
+
+    /* FOOTER */
+    .footer {
+        background-color: #292B32;
+        color: white;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .footer p {
+        font-size: 13px;
+        color: #F7F4F0;
+        line-height: 1.8;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 600px) {
+
+        .header {
+            padding: 20px;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .navbar a {
+            display: inline-block;
+            margin: 8px;
+        }
+
+        .hero-content h1 {
+            font-size: 34px;
+        }
+
+        .hero {
+            min-height: 350px;
+            padding: 60px 20px;
+        }
+    }
+
+</style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+
+        <div class="logo">
+            AURA
+        </div>
+
+        <div class="header-text">
+            Simple Living | Timeless Design
+        </div>
+
+    </div>
+
+
+    <!-- NAVIGATION BAR -->
+    <div class="navbar">
+
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+
+    </div>
+
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+
+        <div class="hero-content">
+
+            <h1>Less is More.</h1>
+
+            <p>
+                Welcome to AURA. Discover a simple and elegant
+                approach to design, creativity and modern living.
+                A space where simplicity meets beauty.
+            </p>
+
+            <button>Explore More</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <div class="footer">
+
+        <p>© 2026 AURA. All Rights Reserved.</p>
+
+        <p>Designed with simplicity and elegance.</p>
+
+    </div>
+
+</body>
+</html>
